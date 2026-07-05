@@ -1,4 +1,4 @@
 {
-  "name": "SnakeBlock",
+  "name": "snake",
   "svgContent": "<rect x=\"3\" y=\"3\" width=\"4\" height=\"4\"></rect><rect x=\"7\" y=\"3\" width=\"4\" height=\"4\"></rect><rect x=\"11\" y=\"3\" width=\"4\" height=\"4\"></rect><rect x=\"11\" y=\"7\" width=\"4\" height=\"4\"></rect><rect x=\"11\" y=\"11\" width=\"4\" height=\"4\"></rect><rect x=\"7\" y=\"11\" width=\"4\" height=\"4\"></rect><rect x=\"7\" y=\"15\" width=\"4\" height=\"4\"></rect><rect x=\"7\" y=\"19\" width=\"4\" height=\"4\"></rect><rect x=\"17\" y=\"11\" width=\"2\" height=\"2\"></rect>"
 }
